@@ -12,7 +12,11 @@ what follows.
 
 **RandevuBul** — QR-based appointment SaaS. In development.
 
-These are closed source; the pinned repos are the things I open up.
+These are closed source. What I open up is pinned below, most recently:
+
+**[Terminal Launchers](https://marketplace.visualstudio.com/items?itemName=muhammetalisongur.terminal-launchers)**
+— VS Code extension that opens terminals and AI coding CLIs beside the editor.
+On the Visual Studio Marketplace.
 
 Before: oBilet, real-time systems for ~25M monthly users · Atlas, LoRaWAN
 backend for ~120,000 field devices.
