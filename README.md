@@ -14,6 +14,10 @@ what follows.
 
 These are closed source. What I open up is pinned below, most recently:
 
+**[OmniFeedback](https://www.npmjs.com/package/omnifeedback)** — React feedback
+library on npm: one hook API for 15 feedback types and six dependency-free
+themes styled after shadcn/ui, MUI, Mantine, Chakra and Ant Design.
+
 **[Terminal Launchers](https://marketplace.visualstudio.com/items?itemName=muhammetalisongur.terminal-launchers)**
 — VS Code extension that opens terminals and AI coding CLIs beside the editor.
 On the Visual Studio Marketplace.
