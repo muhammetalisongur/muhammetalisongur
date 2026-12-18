@@ -10,8 +10,6 @@ for agricultural crew foremen, sold on yearly subscriptions. In paid use.
 **Watchix** — Self-hosted platform that watches external sources and automates
 what follows.
 
-**RandevuBul** — QR-based appointment SaaS. In development.
-
 These are closed source. What I open up is pinned below, most recently:
 
 **[OmniFeedback](https://www.npmjs.com/package/omnifeedback)** — React feedback
