@@ -12,6 +12,10 @@ what follows.
 
 These are closed source. What I open up is pinned below, most recently:
 
+**[Monilux](https://muhammetalisongur.github.io/Monilux/)** — Windows program that
+controls the brightness and power of every connected monitor from the
+notification area. C++20, 11 languages.
+
 **[OmniFeedback](https://www.npmjs.com/package/omnifeedback)** — React feedback
 library on npm: one hook API for 15 feedback types and six dependency-free
 themes styled after shadcn/ui, MUI, Mantine, Chakra and Ant Design.
